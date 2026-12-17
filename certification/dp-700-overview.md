@@ -92,6 +92,7 @@ pie title Exam Domain Distribution
 | [Mock Exam Debriefs](resources/mock-exam/mock-exam-1-debrief.md) ([2](resources/mock-exam-2/mock-exam-2-debrief.md) / [3](resources/mock-exam-3/mock-exam-3-debrief.md)) | Per-question map to topic files + study plan by miss count, one per mock exam |
 | [Exam Tips](resources/exam-tips.md) | Time management, question-type strategies, elimination tactics, case-study playbook, exam-day logistics |
 | [Official Links](resources/official-links.md) | Microsoft documentation and registration, verified live |
+| [T-SQL to PySpark & KQL Drills](resources/drills/drills.md) | 56 translation drills plus 20 exam-style questions for T-SQL users learning PySpark and KQL (`resources/drills/`) |
 | [Code Examples](resources/code-examples/code-examples.md) | Standalone PySpark / T-SQL / KQL example files (`resources/code-examples/{pyspark,tsql,kql}/`) |
 | [Cheat Sheets](resources/cheat-sheets/cheat-sheets.md) | Quick-reference guides for exam topics, each with Gotchas & Traps + Before the Exam checklist |
 | [Anki Deck](resources/anki/anki-deck.md) | 146 spaced-repetition cards generated from the cheat sheets (`resources/anki/`) |
